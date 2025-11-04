@@ -1,0 +1,12 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\AdminDasboard",
+    "\\AdminDasboard\\Models",
+    "\\AdminDasboard\\obj",
+    "\\AdminDasboard\\ViewModels",
+    "\\AdminDasboard\\Views"
+  ],
+  "SelectedNode": "\\AdminDasboard\\Views\\MainWindow.axaml",
+  "PreviewInSolutionExplorer": false
+}
